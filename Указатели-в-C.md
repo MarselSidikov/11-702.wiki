@@ -62,4 +62,19 @@ int main() {
     
     return 0;
 }
+
+### Вывод консоли
+
+```
+Variable 5.5
+Address 0x28ff20
+Size 8
+Size of Address 4
+Value by pointer 5.5
+Address of pointer 0x28ff1c
+___________________
+5 10
+___________________
+Size of user 16
+Size of pointerUser 4
 ```
